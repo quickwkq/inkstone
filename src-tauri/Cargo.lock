@@ -1492,7 +1492,7 @@ dependencies = [
 
 [[package]]
 name = "inkstone"
-version = "0.3.6"
+version = "0.3.7"
 dependencies = [
  "percent-encoding",
  "serde",

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="ink" x1="0.28" y1="0" x2="0.64" y2="1">
+      <stop stop-color="#4878ee"/>
+      <stop offset=".48" stop-color="#193a95"/>
+      <stop offset="1" stop-color="#091937"/>
+    </linearGradient>
+    <linearGradient id="left-page" x1="0" y1=".3" x2="1" y2=".3">
+      <stop stop-color="#fff"/>
+      <stop offset=".36" stop-color="#fff"/>
+      <stop offset=".78" stop-color="#eef4ff"/>
+      <stop offset="1" stop-color="#bbcdf6"/>
+    </linearGradient>
+    <linearGradient id="right-page" x1="0" y1="0" x2=".5" y2="1">
+      <stop stop-color="#fefeff"/>
+      <stop offset="1" stop-color="#eef4ff"/>
+    </linearGradient>
+    <linearGradient id="cover" x2="0" y2="1">
+      <stop stop-color="#deefff"/>
+      <stop offset=".77" stop-color="#558df2"/>
+      <stop offset="1" stop-color="#86b9ff"/>
+    </linearGradient>
+    <linearGradient id="print" x2=".25" y2="1">
+      <stop stop-color="#1d3d9c"/>
+      <stop offset="1" stop-color="#112451"/>
+    </linearGradient>
+  </defs>
+  <!-- The legacy ICNS canvas has a 96px transparent inset on all sides. -->
+  <path fill="url(#ink)" stroke="#9fbfff" stroke-opacity=".32" stroke-width="4" d="
+    M386 96
+    H638 C735 96 787 96 833 122 C862 138 886 162 902 191 C928 237 928 289 928 386
+    V638 C928 735 928 787 902 833 C886 862 862 886 833 902 C787 928 735 928 638 928
+    H386 C289 928 237 928 191 902 C162 886 138 862 122 833 C96 787 96 735 96 638
+    V386 C96 289 96 237 122 191 C138 162 162 138 191 122 C237 96 289 96 386 96Z"/>
+  <g id="mark">
+    <path fill="url(#cover)" d="M178 386 Q178 350 219 341 H805 Q846 350 846 386
+      V706 Q846 754 796 744 C702 725 620 728 542 780 Q512 800 482 780 C404 728 322 725 228 744 Q178 754 178 706Z"/>
+    <path fill="url(#left-page)" d="M206 324 Q206 298 229 287 C321 244 436 261 512 329
+      V750 C438 670 322 647 228 688 Q206 698 206 675Z"/>
+    <path fill="url(#right-page)" d="M818 324 Q818 298 795 287 C703 244 588 261 512 329
+      V750 C586 670 702 647 796 688 Q818 698 818 675Z"/>
+    <path fill="url(#print)" stroke="url(#print)" stroke-width="10" stroke-linejoin="round" d="
+      M264 578 V364 Q292 358 321 358 L381 441 L441 373 Q466 380 490 393
+      V610 Q464 595 434 588 V461 L382 529 L320 450 V570 Q292 570 264 578Z
+      M617 366 Q653 357 693 357 V458 Q727 457 762 464 L656 585 L548 482 Q585 469 617 464Z"/>
+  </g>
+</svg>

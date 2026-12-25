@@ -1,6 +1,8 @@
-# 墨页 Inkstone
+# <img src="public/inkstone.svg" alt="" width="48" height="48"> 墨页 Inkstone
 
 本地优先的开源 macOS Markdown 阅读编辑器，采用 [MIT 许可证](LICENSE)。[下载最新安装包](https://github.com/quickwkq/inkstone/releases)，[历史版本](https://github.com/quickwkq/inkstone-releases/releases)。
+
+[安装与升级](docs/PUBLIC-README.md) · [更新日志](CHANGELOG.md) · [发布检查清单](docs/DISTRIBUTION.md)
 
 ## 开发
 
@@ -8,6 +10,7 @@
 
 ```sh
 npm ci
+npm run check:version
 npm test
 npm run test:native
 npm start
