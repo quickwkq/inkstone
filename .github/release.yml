@@ -1,0 +1,11 @@
+# Summarize merged PRs for maintainers. Review against the previous release tag.
+changelog:
+  categories:
+    - title: 修复
+      labels: [bug]
+    - title: 体验改进
+      labels: [enhancement, accessibility]
+    - title: 文档
+      labels: [documentation]
+    - title: 其他变更
+      labels: ['*']

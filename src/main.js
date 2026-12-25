@@ -13,7 +13,6 @@ import { highlightHTML, exportCodeStyle } from './highlight';
 const $ = s => document.querySelector(s);
 
 const ICONS = {
-  inkstone: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.25" y="3.25" width="13.5" height="13.5" rx="3.25"/><path d="M6.5 8.5c0-1.1.9-2 2-2h3a2 2 0 0 1 2 2v3.75a1.5 1.5 0 0 1-1.5 1.5H8a1.5 1.5 0 0 1-1.5-1.5Z"/><path d="M8.5 9.25h3"/></svg>',
   sidebar: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2.75" y="3.5" width="14.5" height="13" rx="2.5"/><path d="M7.5 3.75v12.5"/></svg>',
   plus: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M10 4.5v11M4.5 10h11"/></svg>',
   search: '<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="9" r="5.25"/><path d="M13 13l3.75 3.75"/></svg>',
@@ -56,7 +55,7 @@ $('#app').innerHTML = `
   <aside class="sidebar" aria-label="文档与导航">
     <div class="sidebar-header">
       <div class="brand">
-        <span class="brand-mark" aria-hidden="true">${ICONS.inkstone}</span>
+        <img class="brand-mark" src="./inkstone.svg" alt="" draggable="false">
         <span class="brand-name">墨页</span>
       </div>
       <button type="button" class="new new-doc-btn" title="新建文档 (⌘N)" aria-label="新建文档">${icon('plus')}<span>新建</span></button>
